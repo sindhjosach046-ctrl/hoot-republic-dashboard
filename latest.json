@@ -1,0 +1,15 @@
+{
+  "lastRun": null,
+  "runCount": 0,
+  "articles": [],
+  "reels": [],
+  "audit": {
+    "totalArticles": 0,
+    "passing": 0,
+    "autoFixed": 0,
+    "needsReview": 0,
+    "avgScore": 0,
+    "imagesEmbedded": 0
+  },
+  "history": []
+}
