@@ -1,15 +1,87 @@
 {
-  "lastRun": null,
-  "runCount": 0,
-  "articles": [],
-  "reels": [],
-  "audit": {
-    "totalArticles": 0,
-    "passing": 0,
-    "autoFixed": 0,
-    "needsReview": 0,
-    "avgScore": 0,
-    "imagesEmbedded": 0
-  },
-  "history": []
+  "run_date": "2026-05-20",
+  "generated_at": "2026-05-20T00:00:00Z",
+  "pipeline_version": "3.0",
+  "total_articles": 5,
+  "articles": [
+    {
+      "id": 1,
+      "slug": "russia-nuclear-exercises-may-2026-65000-troops-sarmat",
+      "headline": "Russia Nuclear Exercises May 2026: Putin Activated the Full Triad With 65,000 Troops and No Warning",
+      "category": "Breaking + Trending",
+      "shock_score": 91,
+      "hoot_india": false,
+      "reel": true,
+      "word_count": 900,
+      "image_url": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/UT4O2PSTPQI7DHCAPIFBFWPHIU.jpg&w=1440",
+      "file": "russia-nuclear-exercises-may-2026-65000-troops-sarmat.html"
+    },
+    {
+      "id": 2,
+      "slug": "mali-jnim-oil-blockade-bamako-2026",
+      "headline": "Mali JNIM Oil Blockade 2026: Al-Qaeda Cut the Fuel and Now Bamako Is Running Out of Time",
+      "category": "Investigation + Trending",
+      "shock_score": 87,
+      "hoot_india": false,
+      "reel": true,
+      "word_count": 1100,
+      "image_url": "https://africacenter.org/wp-content/uploads/2025/09/Mali-JNIM-Attacks-scaled.jpg",
+      "file": "mali-jnim-oil-blockade-bamako-2026.html"
+    },
+    {
+      "id": 3,
+      "slug": "npt-review-conference-2026-nuclear-failure-russia-exercises",
+      "headline": "NPT Review Conference 2026: The Nuclear Treaty Is Breaking Down in Real Time",
+      "category": "Geopolitical Analysis + Trending",
+      "shock_score": 79,
+      "hoot_india": false,
+      "reel": false,
+      "word_count": 950,
+      "image_url": "https://www.nuclear-abolition.com/wp-content/uploads/2026/04/NPT2026-1068x601.jpeg",
+      "file": "npt-review-conference-2026-nuclear-failure-russia-exercises.html"
+    },
+    {
+      "id": 4,
+      "slug": "turkey-f35-s400-nato-deal-2026-inoperable-barrack",
+      "headline": "Turkey F-35 Deal 2026: Washington Is About to Reward Erdogan for Buying Russian Missiles",
+      "category": "Geopolitical Analysis + Trending",
+      "shock_score": 81,
+      "hoot_india": false,
+      "reel": false,
+      "word_count": 950,
+      "image_url": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/01/05/419915.jpg",
+      "file": "turkey-f35-s400-nato-deal-2026-inoperable-barrack.html"
+    },
+    {
+      "id": 5,
+      "slug": "iran-nuclear-program-history-2026-iaea-locked-out-breakout",
+      "headline": "Iran Nuclear Program 2026: From Atoms for Peace to IAEA Locked Out in 69 Years",
+      "category": "Historical Context + Trending",
+      "shock_score": 85,
+      "hoot_india": true,
+      "reel": false,
+      "word_count": 1100,
+      "image_url": "https://static01.nyt.com/images/2025/06/16/multimedia/17israel-iran-iaea/16iran-israel-iaea-swap-jchv-videoSixteenByNine3000.jpg",
+      "file": "iran-nuclear-program-history-2026-iaea-locked-out-breakout.html"
+    }
+  ],
+  "reels": [
+    {
+      "article_id": 1,
+      "file": "reel-script-russia-nuclear-exercises-may-2026.docx",
+      "shock_score": 91
+    },
+    {
+      "article_id": 2,
+      "file": "reel-script-mali-jnim-oil-blockade-2026.docx",
+      "shock_score": 87
+    }
+  ],
+  "themes_covered": [
+    "Russia full nuclear triad activation 65000 troops Sarmat Belarus integration NPT RevCon timing",
+    "Mali JNIM fuel blockade 300 tankers Defense Minister killed Africa Corps confined Gao",
+    "NPT RevCon 2026 third consecutive failure US weak delegation Belarus Article I Iran lockout",
+    "Turkey F-35 reinstatement S-400 inoperable CAATSA waiver Ankara summit precedent problem",
+    "Iran nuclear history 1957-2026 IAEA lockout February 2026 440kg 60pct uranium breakout timeline"
+  ]
 }
